@@ -1,1 +1,19 @@
-
+    {
+      "name": "Example Community Catalog",
+      "description": "Self-hosted packs and Perch reels",
+      "packs": [
+        {
+          "id": "demo-mixed-pack",
+          "title": "Sample Mixed Pack (Reels + Questions)",
+          "author": "Aiz",
+          "version": "1.0.0",
+          "language": "id",
+          "examTag": "Demo",
+          "licence": {
+            "name": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/"
+          },
+          "downloadUrl": "https://your-host.example.com/packs/demo-mixed-pack.json"
+        }
+      ]
+    }
