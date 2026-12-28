@@ -9,7 +9,7 @@
         "name": "CC BY 4.0",
         "url": "https://creativecommons.org/licenses/by/4.0/"
       },
-      "sourceUrl": "https://your-host.example.com/packs/demo-mixed-pack.json",
+      "sourceUrl": "https://aizid.github.io/merak-static-content/packs/demo-mixed-pack.json",
       "examTag": "Demo",
       "format": {
         "durationMinutes": 15,
@@ -25,7 +25,7 @@
         {
           "id": "r1",
           "title": "Quick Tip: Focus in 5 Minutes",
-          "videoUrl": "https://your-host.example.com/media/focus-tip.mp4",
+          "videoUrl": "https://aizid.github.io/merak-static-content/media/focus-tip.mp4",
           "caption": "Try 5 minutes of quiet breathing before studying.",
           "author": "Aiz",
           "licence": "CC BY 4.0",
@@ -44,7 +44,7 @@
             { "id": "c", "text": "10" }
           ],
           "answer": "b",
-          "media": { "image": "https://your-host.example.com/media/q1-diagram.png" },
+          "media": { "image": "https://aizid.github.io/merak-static-content/media/q1-diagram.png" },
           "explanation": {
             "text": "Multiply before adding.",
             "steps": ["Compute 2 × 3 = 6", "Add 2 + 6 = 8"]
@@ -52,8 +52,8 @@
           "skillTag": "math",
           "difficulty": 1,
           "reel": {
-            "questionVideoUrl": "https://your-host.example.com/media/q1-video.mp4",
-            "explanationVideoUrl": "https://your-host.example.com/media/q1-explain.mp4",
+            "questionVideoUrl": "https://aizid.github.io/merak-static-content/media/q1-video.mp4",
+            "explanationVideoUrl": "https://aizid.github.io/merak-static-content/media/q1-explain.mp4",
             "durationSeconds": 20
           }
         },
