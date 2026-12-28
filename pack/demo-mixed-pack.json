@@ -1,1 +1,90 @@
-
+    {
+      "schemaVersion": "1.0",
+      "id": "demo-mixed-pack",
+      "title": "Sample Mixed Pack (Reels + Questions)",
+      "author": "Aiz",
+      "version": "1.0.0",
+      "language": "id",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://your-host.example.com/packs/demo-mixed-pack.json",
+      "examTag": "Demo",
+      "format": {
+        "durationMinutes": 15,
+        "questionCount": 6,
+        "passingScore": 4,
+        "defaultPoints": 1
+      },
+      "skills": [
+        { "id": "focus", "name": "Focus", "passingScore": 1 },
+        { "id": "math", "name": "Math", "passingScore": 2 }
+      ],
+      "reels": [
+        {
+          "id": "r1",
+          "title": "Quick Tip: Focus in 5 Minutes",
+          "videoUrl": "https://your-host.example.com/media/focus-tip.mp4",
+          "caption": "Try 5 minutes of quiet breathing before studying.",
+          "author": "Aiz",
+          "licence": "CC BY 4.0",
+          "durationSeconds": 25,
+          "tag": "focus"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single_choice",
+          "text": "2 + 2 × 3 = ?",
+          "options": [
+            { "id": "a", "text": "12" },
+            { "id": "b", "text": "8" },
+            { "id": "c", "text": "10" }
+          ],
+          "answer": "b",
+          "media": { "image": "https://your-host.example.com/media/q1-diagram.png" },
+          "explanation": {
+            "text": "Multiply before adding.",
+            "steps": ["Compute 2 × 3 = 6", "Add 2 + 6 = 8"]
+          },
+          "skillTag": "math",
+          "difficulty": 1,
+          "reel": {
+            "questionVideoUrl": "https://your-host.example.com/media/q1-video.mp4",
+            "explanationVideoUrl": "https://your-host.example.com/media/q1-explain.mp4",
+            "durationSeconds": 20
+          }
+        },
+        {
+          "id": "q2",
+          "type": "multiple_choice",
+          "text": "Select all prime numbers:",
+          "options": [
+            { "id": "a", "text": "2" },
+            { "id": "b", "text": "4" },
+            { "id": "c", "text": "7" }
+          ],
+          "answer": ["a", "c"],
+          "skillTag": "math",
+          "difficulty": 2
+        },
+        {
+          "id": "q3",
+          "type": "weighted_choice",
+          "text": "A teammate misses a deadline. Best response?",
+          "options": [
+            { "id": "a", "text": "Ignore it", "weight": 1 },
+            { "id": "b", "text": "Offer help to unblock", "weight": 5 },
+            { "id": "c", "text": "Warn publicly", "weight": 2 }
+          ],
+          "answer": { "a": 1, "b": 5, "c": 2 },
+          "skillTag": "focus",
+          "difficulty": 2
+        },
+        { "id": "q4", "type": "numeric", "text": "Square root of 81?", "answer": 9, "skillTag": "math", "difficulty": 1 },
+        { "id": "q5", "type": "short_text", "text": "Capital of Indonesia?", "answer": ["Jakarta", "DKI Jakarta"], "skillTag": "focus", "difficulty": 1 },
+        { "id": "q6", "type": "boolean", "text": "Water boils at 100°C at sea level.", "answer": true, "skillTag": "focus", "difficulty": 1 }
+      ]
+    }
